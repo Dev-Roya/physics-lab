@@ -1,153 +1,121 @@
 <div align="center">
-  <img src="https://img.shields.io/badge/PHYSICS%20LAB-Interactive%20Learning-243b64?style=for-the-badge&logo=atom&logoColor=white" alt="Physics Lab" />
   <h1>⚡ Physics Lab</h1>
-  <p><b>An interactive web laboratory for exploring physics through simulations, experiments, and quizzes.</b></p>
-  <img src="https://img.shields.io/badge/HTML5-e9d5c9?style=flat-square&logo=html5&logoColor=9b4d3b" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-cfe6f5?style=flat-square&logo=css3&logoColor=2f6f96" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-f9edb7?style=flat-square&logo=javascript&logoColor=756512" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-d9d3f5?style=flat-square&logo=python&logoColor=4b438f" alt="Python" />
+  <p><strong>An interactive web laboratory for learning physics through experiments, simulations, and quizzes.</strong></p>
+  <p>
+    <img src="https://img.shields.io/badge/HTML5-Structure-e9d5c9?style=for-the-badge&logo=html5&logoColor=9b4d3b" alt="HTML5" />
+    <img src="https://img.shields.io/badge/CSS3-Design-cfe6f5?style=for-the-badge&logo=css3&logoColor=2f6f96" alt="CSS3" />
+    <img src="https://img.shields.io/badge/JavaScript-Interaction-f9edb7?style=for-the-badge&logo=javascript&logoColor=756512" alt="JavaScript" />
+    <img src="https://img.shields.io/badge/Python-Helper%20Scripts-d9d3f5?style=for-the-badge&logo=python&logoColor=4b438f" alt="Python" />
+  </p>
+  <p><a href="https://github.com/mhndstalrwya-creator/physics-lab">Explore the project</a> · <a href="https://github.com/mhndstalrwya-creator/physics-lab/issues">Suggest an idea</a></p>
 </div>
 
 > **Learn by seeing it, changing it, and trying it.**
 
-## ✦ What this project offers
+## ✦ About the Project
+
+**Physics Lab** is an educational front-end project that presents physics concepts through simple, friendly, and interactive web experiences. It combines a virtual lab, guided activities, interactive formulas, electrical simulations, and randomized quizzes in one responsive interface.
+
+The project supports Arabic and English content and is designed to work on desktop and mobile screens.
+
+## ◌ What You Can Explore
 
 <table>
-  <tr>
-    <td width="50%" valign="top"><b>🔬 Virtual Lab</b><br />Guided experiments and educational activities.</td>
-    <td width="50%" valign="top"><b>⚡ Circuit Simulations</b><br />Conceptual circuit-building and electricity tools.</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><b>📐 Laws & Calculators</b><br />Interactive formulas, values, and physics helpers.</td>
-    <td width="50%" valign="top"><b>🧠 Quizzes</b><br />Random challenges that make revision more engaging.</td>
-  </tr>
+  <tr><td width="50%" valign="top"><h3>🔬 Virtual Laboratory</h3>Guided experiments and educational activities that turn concepts into visible steps.</td><td width="50%" valign="top"><h3>⚡ Electricity & Circuits</h3>Conceptual circuit-building, current-flow, conductor, and measurement simulations.</td></tr>
+  <tr><td width="50%" valign="top"><h3>📐 Laws & Calculators</h3>Interactive formulas, equations, and calculators for practicing physics relationships.</td><td width="50%" valign="top"><h3>🧠 Quizzes & Challenges</h3>Random question rounds selected from an educational question bank.</td></tr>
+  <tr><td width="50%" valign="top"><h3>🌐 Bilingual Interface</h3>Arabic and English language support for a wider learning experience.</td><td width="50%" valign="top"><h3>📱 Responsive Design</h3>A layout adapted for phones, tablets, and desktop screens.</td></tr>
 </table>
 
-<div align="center">
-  <a href="#التشغيل-السريع"><img src="https://img.shields.io/badge/QUICK%20START-Open%20the%20lab-7c6cf2?style=for-the-badge&logo=rocket&logoColor=white" alt="Quick start" /></a>
-</div>
+## 🚀 Quick Start
 
-<details>
-  <summary><b>Project highlights</b></summary>
-  <br />
-  <ul>
-    <li>Responsive interface for desktop and mobile screens.</li>
-    <li>Arabic and English interface support.</li>
-    <li>Local progress saving with browser <code>localStorage</code>.</li>
-    <li>Focused on learning concepts safely through simplified models.</li>
-  </ul>
-</details>
+### Open locally
 
----
+1. Download or clone the repository.
+2. Open `login.html` in Chrome, Edge, or Firefox.
+3. Use the demo login or create a local account from the registration page.
 
-# ElectroLab – مختبر الفيزياء والكهرباء التفاعلي
-
-**ElectroLab** هو مختبر تعليمي تفاعلي باللغة العربية والإنجليزية يساعد الطلاب على مراجعة أساسيات الكهرباء والإلكترونيات من خلال القوانين، التجارب المبسطة، الاختبارات، والمختبر الافتراضي.
-
-> هذا المشروع نسخة تعليمية تعمل بالكامل داخل المتصفح، ولا تحتاج إلى خادم خلفي أو قاعدة بيانات.
-
-## المميزات
-
-- واجهة ثنائية اللغة: العربية والإنجليزية.
-- صفحة رئيسية للوصول السريع إلى أدوات المختبر.
-- مختبر افتراضي مبسط للتجربة والتعلم.
-- مكتبة قوانين تحتوي على 29 قانونًا ومعادلة في الكهرباء والإلكترونيات.
-- حاسبة تفاعلية للقيمة المفقودة في القانون عند إدخال القيم المعروفة.
-- صفحة للتجارب الإلكترونية والأنشطة التعليمية.
-- اختبارات وتحديات: يتم اختيار 5 أسئلة عشوائية في كل جولة من بنك يضم 39 سؤالًا.
-- صفحة ملف شخصي لحفظ التقدم محليًا.
-- محلل صور تجريبي للتوضيح التعليمي.
-- تصميم متجاوب مناسب للحاسوب والهاتف.
-
-## التشغيل السريع
-
-### الطريقة الأولى: فتح الملف مباشرة
-
-1. نزّل المستودع أو اضغط **Code → Download ZIP**.
-2. فك الضغط عن الملفات.
-3. افتح `login.html` في Chrome أو Edge أو Firefox.
-4. سجّل الدخول بحساب تجريبي أو أنشئ حسابًا من صفحة التسجيل.
-
-### الطريقة الثانية: باستخدام خادم محلي
-
-تشغيل خادم محلي أفضل لتجنب بعض قيود المتصفح على الملفات المحلية:
+### Run a local server
 
 ```bash
 python3 -m http.server 8000
 ```
 
-بعد ذلك افتح `http://localhost:8000` في المتصفح. يمكن أيضًا استخدام إضافة **Live Server** في Visual Studio Code.
+Then open `http://localhost:8000`. You can also use the **Live Server** extension in Visual Studio Code.
 
-## الصفحات الرئيسية
+## 🧭 Main Pages
 
-| الصفحة | الوصف |
+| Page | Purpose |
 | --- | --- |
-| `index.html` | نقطة البداية والتحويل إلى واجهة التطبيق |
-| `login.html` | تسجيل الدخول |
-| `register.html` | إنشاء حساب تجريبي |
-| `home.html` | الصفحة الرئيسية ولوحة الوصول للأدوات |
-| `lab.html` | المختبر الافتراضي |
-| `analyzer.html` | محلل الصور التجريبي |
-| `experiments.html` | التجارب والأنشطة الإلكترونية |
-| `laws.html` | القوانين والمعادلات والحاسبة التفاعلية |
-| `quiz.html` | الاختبارات والتحديات العشوائية |
-| `profile.html` | الملف الشخصي والتقدم التعليمي |
+| `index.html` | Entry point and navigation |
+| `login.html` | Demo login page |
+| `register.html` | Create a local demo account |
+| `home.html` | Main dashboard |
+| `lab.html` | Virtual laboratory |
+| `analyzer.html` | Educational image analyzer demonstration |
+| `experiments.html` | Experiments and activities |
+| `laws.html` | Laws, formulas, and calculators |
+| `quiz.html` | Random quizzes and challenges |
+| `profile.html` | User profile and local progress |
+| `circuit-builder.html` | Circuit components and learning check |
+| `conductors.html` | Conductor and insulator examples |
+| `current-flow.html` | Voltage, resistance, and Ohm's law |
+| `meters.html` | Voltmeter, ammeter, and ohmmeter readings |
 
-## هيكل الملفات
+## 🛠️ Technologies
+
+<div align="center"><img src="https://skillicons.dev/icons?i=html,css,js,python&perline=4&theme=light" alt="HTML CSS JavaScript Python" /></div>
+
+- **HTML5** for page structure.
+- **CSS3** for visual design and responsive layouts.
+- **Vanilla JavaScript** for interactions, calculations, translations, simulations, and progress handling.
+- **Python** for the supporting simulation update script.
+- **localStorage** for local demo accounts and learning progress.
+
+## 🗂️ Project Structure
 
 ```text
 .
-├── index.html
-├── login.html
-├── register.html
-├── home.html
-├── lab.html
+├── index.html                 # Entry point
+├── login.html / register.html # Local demo account pages
+├── home.html / profile.html   # Dashboard and progress
+├── lab.html / experiments.html
+├── laws.html / quiz.html
 ├── analyzer.html
-├── experiments.html
-├── laws.html
-├── quiz.html
-├── profile.html
-├── app.js       # منطق التطبيق، الترجمة، الحسابات، وحفظ التقدم
-├── style.css    # التنسيق العام والتصميم المتجاوب
-├── README.md
-└── .gitignore
+├── circuit-builder.html
+├── conductors.html
+├── current-flow.html
+├── meters.html
+├── app.js
+├── style.css / simulations.css
+├── circuit-sim.js
+├── conductors-sim.js
+├── flow-sim.js
+├── meters-sim.js
+├── add_simulations.py
+└── README.md
 ```
 
-## التقنيات المستخدمة
+## ⚠️ Current Scope
 
-- HTML5 لبناء الصفحات.
-- CSS3 للتصميم والتجاوب.
-- JavaScript بنمط Vanilla JavaScript دون إطار عمل خارجي.
-- `localStorage` لحفظ الحسابات التجريبية والتقدم داخل المتصفح.
+This is an educational front-end model, not a certified scientific or electrical engineering tool.
 
-## ملاحظات وحدود النسخة الحالية
+- Accounts and progress are stored locally in the browser.
+- There is no production database or secure back-end authentication.
+- The image analyzer is an educational demonstration and does not perform real AI computer vision.
+- The electrical simulations are simplified conceptual examples.
+- Clearing browser data or switching browsers may remove local demo progress.
+- Do not use the simulations as instructions for connecting real hardware.
 
-- الحسابات والتقدم محفوظة محليًا في المتصفح، وليست نظام مصادقة آمنًا.
-- لا توجد قاعدة بيانات أو خادم خلفي في هذه النسخة.
-- محلل الصور تجريبي ويعتمد على منطق توضيحي، ولا ينفذ تعرفًا بصريًا حقيقيًا بالذكاء الاصطناعي.
-- المختبر الافتراضي نموذج تعليمي مبسط وليس محرك محاكاة كهربائية احترافيًا.
-- حذف بيانات المتصفح أو استخدام متصفح آخر قد يؤدي إلى فقدان الحساب التجريبي والتقدم المحفوظ.
+## 🌱 Future Ideas
 
-## أفكار للتطوير مستقبلًا
+- Add a back-end and database for secure accounts and progress.
+- Improve circuit simulations and add experiment charts.
+- Connect the analyzer to a real computer-vision model.
+- Add printable quiz reports and teacher progress dashboards.
+- Expand bilingual content and accessibility support.
 
-- إضافة خادم خلفي وقاعدة بيانات للحسابات والتقدم.
-- تطوير محاكاة كهربائية أكثر دقة للمقاومات والدوائر.
-- ربط محلل الصور بنموذج رؤية حاسوبي حقيقي.
-- إضافة رسوم بيانية وقياسات تفاعلية للتجارب.
-- إضافة لوحة للمعلم لمتابعة نتائج الطلاب.
-- توفير اختبارات قابلة للطباعة وتقارير للنتائج.
+## 🤝 Contributions
 
-## المساهمة
+Suggestions and educational improvements are welcome. Please keep the Arabic and English experience consistent and test the main pages before opening a pull request.
 
-للمساهمة، أنشئ فرعًا جديدًا، أجرِ التعديل، ثم افتح Pull Request مع وصف واضح للتغيير. يرجى الحفاظ على دعم اللغتين العربية والإنجليزية واختبار الصفحات الأساسية قبل إرسال التعديل.
-
-© eng.ayloool
-
-## New interactive simulation pages
-This update adds four standalone pages linked from the sidebar and dashboard:
-- `circuit-builder.html`: add circuit components and run a basic learning check.
-- `conductors.html`: test conductor/insulator material examples.
-- `current-flow.html`: change voltage and resistance sliders and see Ohm's law results update live.
-- `meters.html`: simulate voltmeter, ammeter, and ohmmeter readings.
-
-The simulations are educational front-end models, not a certified electrical circuit solver. Use low-voltage conceptual examples only; do not connect real hardware based on this demo.
+<div align="center"><sub>Built by Roya with curiosity, calm colors, and a love of learning.</sub></div>
