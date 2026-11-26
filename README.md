@@ -1,3 +1,45 @@
+<div align="center">
+  <img src="https://img.shields.io/badge/PHYSICS%20LAB-Interactive%20Learning-243b64?style=for-the-badge&logo=atom&logoColor=white" alt="Physics Lab" />
+  <h1>⚡ Physics Lab</h1>
+  <p><b>An interactive web laboratory for exploring physics through simulations, experiments, and quizzes.</b></p>
+  <img src="https://img.shields.io/badge/HTML5-e9d5c9?style=flat-square&logo=html5&logoColor=9b4d3b" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-cfe6f5?style=flat-square&logo=css3&logoColor=2f6f96" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-f9edb7?style=flat-square&logo=javascript&logoColor=756512" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-d9d3f5?style=flat-square&logo=python&logoColor=4b438f" alt="Python" />
+</div>
+
+> **Learn by seeing it, changing it, and trying it.**
+
+## ✦ What this project offers
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>🔬 Virtual Lab</b><br />Guided experiments and educational activities.</td>
+    <td width="50%" valign="top"><b>⚡ Circuit Simulations</b><br />Conceptual circuit-building and electricity tools.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>📐 Laws & Calculators</b><br />Interactive formulas, values, and physics helpers.</td>
+    <td width="50%" valign="top"><b>🧠 Quizzes</b><br />Random challenges that make revision more engaging.</td>
+  </tr>
+</table>
+
+<div align="center">
+  <a href="#التشغيل-السريع"><img src="https://img.shields.io/badge/QUICK%20START-Open%20the%20lab-7c6cf2?style=for-the-badge&logo=rocket&logoColor=white" alt="Quick start" /></a>
+</div>
+
+<details>
+  <summary><b>Project highlights</b></summary>
+  <br />
+  <ul>
+    <li>Responsive interface for desktop and mobile screens.</li>
+    <li>Arabic and English interface support.</li>
+    <li>Local progress saving with browser <code>localStorage</code>.</li>
+    <li>Focused on learning concepts safely through simplified models.</li>
+  </ul>
+</details>
+
+---
+
 # ElectroLab – مختبر الفيزياء والكهرباء التفاعلي
 
 **ElectroLab** هو مختبر تعليمي تفاعلي باللغة العربية والإنجليزية يساعد الطلاب على مراجعة أساسيات الكهرباء والإلكترونيات من خلال القوانين، التجارب المبسطة، الاختبارات، والمختبر الافتراضي.
